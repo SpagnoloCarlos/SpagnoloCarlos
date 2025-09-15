@@ -1,55 +1,111 @@
-<h1 align="center">Hi 👋, I'm Carlos Andres Spagnolo</h1>
-<h3 align="center">Full Stack Developer</h3>
 
-- 💻 I’m currently looking for a job as a Full Stack Developer
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:e5e7eb,50:3b82f6,100:6366f1&height=200&section=header&text=¡Hola!%20Soy%20Carlos&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=35" alt="Header"/>
+</div>
 
-- 🌱 I’m learning **React Native, Node.js, Phyton, SQL**
+## 👨‍💻 Sobre Mí
 
-- 📫 How to reach me **carlos.andres.spagnolo@gmail.com**
-
-_____
-
-### Programming languages
-<p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.python.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Python-logo-notext.svg/110px-Python-logo-notext.svg.png" alt="python" width="40" height="40"/> </a>
+<p>
+  Soy un <strong>desarrollador frontend</strong> especializado en <strong>TypeScript</strong>, enfocado en crear experiencias web dinámicas, interactivas y de alto rendimiento. Domino tecnologías como <strong>React.js</strong> y <strong>Next.js</strong> para el desarrollo de aplicaciones modernas, optimizadas y visualmente atractivas. Asimismo, empleo <strong>Astro</strong> para la creación de sitios estáticos ultrarrápidos, ofreciendo experiencias de usuario fluidas y eficientes.
 </p>
 
-_____
+---
 
-### FrontEnd Development
-<p align="left">
-<a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a>
-</p>
+## 🚀 Mi Stack Tecnológico
 
-_____
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,styledcomponents,astro,html,css,js,nodejs,express,nest,mongodb,postgresql,prisma,mysql,git,postman" />
+  </a>
+</div>
 
-### Backend Development
+---
 
-<p align="left">
-   <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a>
-</p>
+## 🛠️ Mis Proyectos Destacados
 
-_____
+<table width="100%" align="center">
+  <tr>
+    <td width="50%" valign="middle">
+      <h3 align="center">chrome-ai</h3>
+      <p align="center">
+        <a href="https://github.com/SpagnoloCarlos/chrome-ai" target="_blank">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=SpagnoloCarlos&repo=chrome-ai&theme=radical" alt="chrome-ai"/>
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="middle">
+      <h3 align="center">pannello</h3>
+      <p align="center">
+        <a href="https://github.com/SpagnoloCarlos/pannello" target="_blank">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=SpagnoloCarlos&repo=pannello&theme=radical" alt="pannello"/>
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <h3 align="center">sombrias-creaciones</h3>
+      <p align="center">
+        <a href="https://github.com/SpagnoloCarlos/sombrias-creaciones" target="_blank">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=SpagnoloCarlos&repo=sombrias-creaciones&theme=radical" alt="sombrias-creaciones"/>
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="middle">
+      <h3 align="center">helmsman-task</h3>
+      <p align="center">
+        <a href="https://github.com/SpagnoloCarlos/helmsman-task" target="_blank">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=SpagnoloCarlos&repo=helmsman-task&theme=radical" alt="helmsman-task"/>
+        </a>
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="middle">
+      <h3 align="center">e-commerce</h3>
+      <p align="center">
+        <a href="https://github.com/SpagnoloCarlos/e-commerce" target="_blank">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=SpagnoloCarlos&repo=e-commerce&theme=radical" alt="e-commerce"/>
+        </a>
+      </p>
+    </td>
+    <td width="50%" valign="middle">
+      <h3 align="center">sunnyside</h3>
+      <p align="center">
+        <a href="https://github.com/SpagnoloCarlos/sunnyside" target="_blank">
+          <img src="https://github-readme-stats.vercel.app/api/pin/?username=SpagnoloCarlos&repo=sunnyside&theme=radical" alt="sunnyside"/>
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
 
+---
 
-### Database
-<p align="left">
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank"> <img src="https://cdn-icons-png.flaticon.com/512/528/528260.png" alt="mysql" width="40" height="40"/> </a> 
-</p>
+## 📊 Mis Estadísticas de GitHub
 
-_____
+<div align="center">
+  <a href="https://github.com/SpagnoloCarlos">
+    <img src="https://github-readme-stats.vercel.app/api?username=SpagnoloCarlos&show_icons=true&theme=radical&rank_icon=github" alt="Estadísticas de GitHub de Carlos Spagnolo"/>
+  </a>
+  <a href="https://github.com/SpagnoloCarlos">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SpagnoloCarlos&layout=compact&theme=radical" alt="Lenguajes más usados por Carlos Spagnolo"/>
+  </a>
+</div>
 
-### Tools
-<p align="left">
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> </a> <a href="https://mochajs.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mochajs/mochajs-icon.svg" alt="mocha" width="40" height="40"/> </a>
-</p>
+---
 
-_____
+## 📫 Contacto
 
-### Contact me:
-<p align="left">
-  <a href="https://linkedin.com/in/carlos-spagnolo-andres" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="carlos-spagnolo" height="30" width="40" /></a> 
-</p>
-
-
-
+<div align="center">
+  <p>¡Conectemos! Siempre estoy abierto a colaborar en proyectos interesantes.</p>
+  <a href="https://www.linkedin.com/in/carlos-spagnolo-andres/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:carlos.andres.spagnolo@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+  </a>
+  <a href="https://carlos-spagnolo.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
+</div>
